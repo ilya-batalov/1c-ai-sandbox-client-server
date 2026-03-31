@@ -1,0 +1,9 @@
+[NHS_COMMUNICATION]
+; HASP Network License Manager address.
+; Replace with the IP of your host running hasplms (Sentinel LDK License Manager).
+NH_SERVER_ADDR = <YOUR_HASP_SERVER_IP>
+
+[NHS_LICENSE_MANAGER]
+; Disable broadcast search — use only the specified server address.
+NH_TCPIP_METHOD = TCP
+NH_USE_BROADCAST = Disabled

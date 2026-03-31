@@ -69,6 +69,7 @@ services:
       - onec-licenses:/var/1C/licenses
       - onec-data:/var/lib/onec
       - onec-logs:/var/log/onec
+      - ./onec-server/nethasp.ini:/opt/1cv8/conf/nethasp.ini:ro
     healthcheck:
       test:
         [
