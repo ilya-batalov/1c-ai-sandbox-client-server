@@ -23,6 +23,7 @@ infra/vm/infobases.txt
 infra/vm/.env
 infra/vm/.env.*
 !infra/vm/.env.example
+infra/vm/onec-server/nethasp.ini
 
 **/.env
 **/.env.local
@@ -35,8 +36,8 @@ infra/vm/.env.*
 backups/
 .tmp/
 
-# 1C platform installers (local-only; do not publish)
-.devcontainer/distr/*.run
+# 1C platform installers and distribution artifacts (local-only; do not publish)
+.devcontainer/distr/*
 !.devcontainer/distr/.gitkeep
 
 # Editor / IDE
